@@ -6,6 +6,10 @@ All notable changes to filex-sign are listed here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- golang.org/x/crypto v0.60.0 (was v0.59.0).
+
 ## [0.3.3] - 2026-11-13
 
 ### Changed

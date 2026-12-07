@@ -502,6 +502,6 @@
   },
   "wasm": {
     "url": "https://github.com/BRF-Tech/filex-sign/releases/download/{tag}/plugin.wasm",
-    "sha256": "89347d5493802288499c89031bf975cd6ad3300bfe8f8d8da8aafd42013187c8"
+    "sha256": "fbc5feaa7bd27b99854e152ce03b9010f1e65e0b883b6958b128b4fe50052ebc"
   }
 }

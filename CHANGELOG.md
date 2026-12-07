@@ -6,6 +6,8 @@ All notable changes to filex-sign are listed here. The format follows
 
 ## [Unreleased]
 
+## [0.3.5] - 2026-12-07
+
 ### Changed
 
 - github.com/digitorus/pkcs7 v0.0.0-20261207145846-7cfcfa4eef35 (was
@@ -739,6 +741,7 @@ The MVP (M1) of the e-signature app for filex's app-plugin platform.
   the whole flow without a wasm runtime.
 
 [Unreleased]: https://github.com/BRF-Tech/filex-sign/compare/v0.3.1...HEAD
+[0.3.5]: https://github.com/BRF-Tech/filex-sign/releases/tag/v0.3.5
 [0.3.4]: https://github.com/BRF-Tech/filex-sign/releases/tag/v0.3.4
 [0.3.3]: https://github.com/BRF-Tech/filex-sign/releases/tag/v0.3.3
 [0.3.2]: https://github.com/BRF-Tech/filex-sign/releases/tag/v0.3.2

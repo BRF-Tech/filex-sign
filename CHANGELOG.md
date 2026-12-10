@@ -10,6 +10,7 @@ All notable changes to filex-sign are listed here. The format follows
 
 - golang.org/x/sys v0.51.0 (was v0.50.0).
 - golang.org/x/crypto v0.61.0 (was v0.60.0).
+- golang.org/x/image v0.49.0 (was v0.48.0).
 
 ## [0.3.5] - 2026-12-07
 

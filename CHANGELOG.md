@@ -6,6 +6,10 @@ All notable changes to filex-sign are listed here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- github.com/digitorus/pdfsign v1.0.1 (was v1.0.0).
+
 ## [0.3.6] - 2026-12-10
 
 ### Changed

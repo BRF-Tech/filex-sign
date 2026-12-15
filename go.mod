@@ -7,7 +7,7 @@ toolchain go1.27.3
 require (
 	github.com/brf-tech/filex/backend v0.50.0
 	github.com/digitorus/pdf v0.3.0
-	github.com/digitorus/pdfsign v1.0.0
+	github.com/digitorus/pdfsign v1.0.1
 	github.com/digitorus/pkcs7 v0.0.0-20261207145846-7cfcfa4eef35
 	github.com/digitorus/timestamp v0.0.0-20260914073129-b4b58b92aa51
 	github.com/go-text/typesetting v0.3.5

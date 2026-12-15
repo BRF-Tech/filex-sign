@@ -1,7 +1,7 @@
 {
   "manifest_version": 1,
   "name": "sign",
-  "version": "0.3.6",
+  "version": "0.3.7",
   "label": {
     "en": "e-Signature",
     "tr": "e-İmza",
@@ -502,6 +502,6 @@
   },
   "wasm": {
     "url": "https://github.com/BRF-Tech/filex-sign/releases/download/{tag}/plugin.wasm",
-    "sha256": "2d8cca1bd32e081221c7e090100dda9494df68c4d662ba00ae6807ebbdfe78a2"
+    "sha256": "1a42b508d27e46fb6215e0685d86282e5e6d569faf98a91bad5d6def65fc9a02"
   }
 }

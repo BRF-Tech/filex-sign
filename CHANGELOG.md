@@ -6,6 +6,8 @@ All notable changes to filex-sign are listed here. The format follows
 
 ## [Unreleased]
 
+## [0.3.8] - 2026-12-16
+
 ### Changed
 
 - golang.org/x/crypto v0.62.0 (was v0.61.0).
@@ -759,6 +761,7 @@ The MVP (M1) of the e-signature app for filex's app-plugin platform.
   the whole flow without a wasm runtime.
 
 [Unreleased]: https://github.com/BRF-Tech/filex-sign/compare/v0.3.1...HEAD
+[0.3.8]: https://github.com/BRF-Tech/filex-sign/releases/tag/v0.3.8
 [0.3.7]: https://github.com/BRF-Tech/filex-sign/releases/tag/v0.3.7
 [0.3.6]: https://github.com/BRF-Tech/filex-sign/releases/tag/v0.3.6
 [0.3.5]: https://github.com/BRF-Tech/filex-sign/releases/tag/v0.3.5

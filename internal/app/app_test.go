@@ -317,6 +317,12 @@ func TestManifestAndHandlersAgree(t *testing.T) {
 			t.Errorf("the manifest does not declare the %q setting", want)
 		}
 	}
+	// A tenant has its own time stamping, the switch and the address together.
+	for _, s := range m.Settings {
+		if !s.TenantScoped {
+			t.Errorf("setting %q cannot be set per tenant", s.Key)
+		}
+	}
 }
 
 // ⚠⚠ Asking people to sign is a permission the administrator hands out;
@@ -355,10 +361,10 @@ func TestManifest_AskingIsAPermissionSigningIsNot(t *testing.T) {
 			t.Errorf("the request permission has no %s label or description", lang)
 		}
 	}
-	// filex before 0.49.0 does not know user_permissions or requires and
-	// refuses the whole manifest, so the range has to say so up front.
-	if m.Filex != ">=0.49.0" {
-		t.Errorf("filex: %q, want >=0.49.0 (the first filex that knows user_permissions)", m.Filex)
+	// filex before 0.74.0 does not know tenant_scoped (and before 0.49.0 not
+	// user_permissions), so the range has to say so up front.
+	if m.Filex != ">=0.74.0" {
+		t.Errorf("filex: %q, want >=0.74.0 (the first filex that knows tenant_scoped)", m.Filex)
 	}
 
 	gatedActions := map[string]bool{ActionRequest: true}

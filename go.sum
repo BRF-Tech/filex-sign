@@ -1,5 +1,5 @@
-github.com/brf-tech/filex/backend v0.50.0 h1:VnsTnEOOC3oklSBfhGqjJ0hD3jAwUMjw89zUmZFh5b0=
-github.com/brf-tech/filex/backend v0.50.0/go.mod h1:ZskevmioLUUOPP8+eirwUFGbZwxXEQ/em3633PTJCp4=
+github.com/brf-tech/filex/backend v0.74.0 h1:C5vsjLMqLFJtJDUoIGn0ZJ5i4uv5zj5BKHQLvITZPYo=
+github.com/brf-tech/filex/backend v0.74.0/go.mod h1:zXo8jYO60XnT8tLgO+X20XcBu9hZ0KR3YnYTEghqQTw=
 github.com/digitorus/pdf v0.3.0 h1:v3Pj6u/suIiPprrVQTnx2zkKobyhX0lqbcS4jR0SN/o=
 github.com/digitorus/pdf v0.3.0/go.mod h1:hAVtI9P/OwJ4Hk+xoxxpLfBL3KHFpEFfcKMAnv02F80=
 github.com/digitorus/pdfsign v1.0.1 h1:SgbYrl6KS5Sp1sf0s3YZ/H3QG94/wW1zXK0g4urvmuw=

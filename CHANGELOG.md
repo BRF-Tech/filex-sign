@@ -6,6 +6,19 @@ All notable changes to filex-sign are listed here. The format follows
 
 ## [Unreleased]
 
+Needs **filex v0.74.0** or later. No new permission.
+
+### Added
+
+- **A tenant can have its own time stamping.** On a filex with several tenants
+  each tenant's administrator can switch time stamping on or off and name the
+  authority. Until they do, the platform's settings apply. The permission to
+  reach an authority other than freetsa.org stays the platform administrator's.
+
+### Changed
+
+- The filex SDK the module is built with is v0.74.0 (was v0.50.0).
+
 ## [0.3.8] - 2026-12-16
 
 ### Changed

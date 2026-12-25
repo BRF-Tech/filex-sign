@@ -756,6 +756,12 @@ Two settings, both read through the `settings` permission:
 - `tsa_url` (string, default `https://freetsa.org/tsr`, shown only when the
   first is on)
 
+Both are `tenant_scoped` (filex ≥ 0.74.0): on a filex with several tenants a
+tenant's administrator can give the tenant its own value, and `settings_get`
+answers it for that tenant's calls. The app does nothing for this. The `http:`
+grants stay the installation's: a tenant that names another host gets no stamp
+until the platform administrator grants that host.
+
 The RFC 3161 request is made with Go's own `http.Client` (`pdfsig.timestampToken`),
 and a wasm guest has no sockets: `internal/hostnet` swaps Go's
 `http.DefaultTransport` for one that hands the request to filex's
@@ -1168,7 +1174,7 @@ Beyond that, the suite enforces the rules that are this app's own:
 - **who may ask**: exactly one user permission (`request`, default `user`,
   labelled and described in every language); only the `request` action and
   view require it; an action requires what its view requires; the manifest
-  says `filex: ">=0.49.0"` (`TestManifest_AskingIsAPermissionSigningIsNot`).
+  says `filex: ">=0.74.0"` (`TestManifest_AskingIsAPermissionSigningIsNot`).
 - **surfaces**: at most one primary button per step; a `select` stays small
   enough to draw as buttons; `show_when` / `required_when` name a field of the
   same form; the file name is asked only when the output is a new file.

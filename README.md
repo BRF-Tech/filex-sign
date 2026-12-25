@@ -76,9 +76,9 @@ signature and giving one must not look like two products.
 
 ## Install
 
-**Needs filex v0.49.0 or later** (the first filex that knows an app's own
-permissions; an older one refuses the manifest). On filex v0.43.0-v0.48.x,
-install `v0.1.1`.
+**Needs filex v0.74.0 or later** (the first filex where a tenant can have its
+own value of an app's setting). On filex v0.49.0-v0.73.x install `v0.3.8`, on
+v0.43.0-v0.48.x `v0.1.1`.
 
 Admin → Plugins → Apps → Install → **GitHub repository** →
 `BRF-Tech/filex-sign` at a release tag (for example `v0.3.0`). filex fetches
@@ -365,6 +365,10 @@ Off by default. Admin → Plugins → **Apps** → e-Signature → **Settings**:
   `https://freetsa.org/tsr`, which is the host the manifest asks permission
   for. Another host needs its own `http:` grant.
 
+On a filex with several tenants each tenant can have its own value of both:
+its administrator sets them, and until then the platform's apply. The grant for
+another host stays the platform administrator's to give.
+
 The request carries the signature's **digest and a nonce** - the document
 never leaves the installation. If the authority cannot be reached the
 signature is still made, without a stamp, and the report and the job message
@@ -472,7 +476,7 @@ same test holds `filex-app.json`: every text in every declared language.
 filex v0.43.0 hands an app the reader's own language, a language pack's
 included, so `es`, `de` and `fr` are read as written. (Older hosts narrowed
 every locale but Turkish to `en` - they cannot install this app, which
-declares `filex: ">=0.49.0"`.) The app answers `es`, `de` and `fr` whenever it
+declares `filex: ">=0.74.0"`.) The app answers `es`, `de` and `fr` whenever it
 is asked in them; the tests ask directly (`TestEveryLanguage_*`).
 
 The test suite is also where the product rules are enforced, not just the
@@ -528,7 +532,7 @@ The guest SDK is filex's own Go module, pinned in `go.mod` to the filex
 release this app targets:
 
 ```
-require github.com/brf-tech/filex/backend v0.49.0
+require github.com/brf-tech/filex/backend v0.74.0
 ```
 
 A fresh clone needs nothing else checked out: `go build` fetches

@@ -18,7 +18,7 @@
   },
   "icon": "sign",
   "homepage": "https://github.com/BRF-Tech/filex-sign",
-  "filex": ">=0.49.0",
+  "filex": ">=0.74.0",
   "languages": [
     "en",
     "tr",
@@ -138,6 +138,7 @@
     {
       "key": "tsa_enabled",
       "type": "bool",
+      "tenant_scoped": true,
       "label": {
         "en": "Add a time stamp to every signature",
         "tr": "Her imzaya zaman damgası ekle",
@@ -157,6 +158,7 @@
     {
       "key": "tsa_url",
       "type": "string",
+      "tenant_scoped": true,
       "label": {
         "en": "Time-stamping authority",
         "tr": "Zaman damgası makamı",
@@ -502,6 +504,6 @@
   },
   "wasm": {
     "url": "https://github.com/BRF-Tech/filex-sign/releases/download/{tag}/plugin.wasm",
-    "sha256": "20a44413e068a1993f3e278d93ef04ba219a1cf679d89bddcdfb006a424bd523"
+    "sha256": "bab761031acacc56c0374ff8626d0290bfbf3c8400b3cd6af73edcbf64257f67"
   }
 }

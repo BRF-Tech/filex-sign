@@ -773,7 +773,7 @@ The MVP (M1) of the e-signature app for filex's app-plugin platform.
 - Host-side test harness (`internal/host.Fake` + throw-away CA) covering
   the whole flow without a wasm runtime.
 
-[Unreleased]: https://github.com/BRF-Tech/filex-sign/compare/v0.3.1...HEAD
+[Unreleased]: https://github.com/BRF-Tech/filex-sign/compare/v0.3.8...HEAD
 [0.3.8]: https://github.com/BRF-Tech/filex-sign/releases/tag/v0.3.8
 [0.3.7]: https://github.com/BRF-Tech/filex-sign/releases/tag/v0.3.7
 [0.3.6]: https://github.com/BRF-Tech/filex-sign/releases/tag/v0.3.6

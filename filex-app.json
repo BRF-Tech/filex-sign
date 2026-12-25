@@ -167,11 +167,11 @@
         "fr": "Autorité d’horodatage"
       },
       "help": {
-        "en": "The RFC 3161 endpoint. Empty uses https://freetsa.org/tsr, which is the host this app asks permission for; another host needs its own http: grant.",
-        "tr": "RFC 3161 adresi. Boş bırakılırsa bu uygulamanın izin istediği https://freetsa.org/tsr kullanılır; başka bir adres kendi http: iznini ister.",
-        "es": "El endpoint RFC 3161. Si se deja vacío, se usa https://freetsa.org/tsr, que es el host para el que esta aplicación pide permiso; otro host necesita su propio permiso http:.",
-        "de": "Der RFC-3161-Endpunkt. Leer bedeutet https://freetsa.org/tsr - der Host, für den diese App eine Berechtigung anfordert; ein anderer Host braucht seine eigene http:-Berechtigung.",
-        "fr": "L’endpoint RFC 3161. Vide, https://freetsa.org/tsr est utilisé - l’hôte pour lequel cette application demande l’autorisation ; un autre hôte nécessite sa propre autorisation http:."
+        "en": "The RFC 3161 endpoint. Empty uses https://freetsa.org/tsr, which is the host this app asks permission for. The permission for another authority's address is given by the platform administrator.",
+        "tr": "RFC 3161 adresi. Boş bırakılırsa bu uygulamanın izin istediği https://freetsa.org/tsr kullanılır. Başka bir makamın adresine izni platform yöneticisi verir.",
+        "es": "El endpoint RFC 3161. Si se deja vacío, se usa https://freetsa.org/tsr, que es el host para el que esta aplicación pide permiso. El permiso para la dirección de otra autoridad lo da el administrador de la plataforma.",
+        "de": "Der RFC-3161-Endpunkt. Leer bedeutet https://freetsa.org/tsr - der Host, für den diese App eine Berechtigung anfordert. Die Berechtigung für die Adresse eines anderen Dienstes erteilt der Plattformadministrator.",
+        "fr": "L’endpoint RFC 3161. Vide, https://freetsa.org/tsr est utilisé - l’hôte pour lequel cette application demande l’autorisation. L’autorisation pour l’adresse d’une autre autorité est donnée par l’administrateur de la plateforme."
       },
       "placeholder": "https://freetsa.org/tsr",
       "show_when": {
@@ -504,6 +504,6 @@
   },
   "wasm": {
     "url": "https://github.com/BRF-Tech/filex-sign/releases/download/{tag}/plugin.wasm",
-    "sha256": "bab761031acacc56c0374ff8626d0290bfbf3c8400b3cd6af73edcbf64257f67"
+    "sha256": "109f0d8a60ba4e0e11dcb1a93e5d6716c4e11d44a8ccfc7f5b55a8875ac9cb44"
   }
 }

@@ -6,6 +6,8 @@ All notable changes to filex-sign are listed here. The format follows
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-27
+
 Needs **filex v0.74.0** or later. No new permission.
 
 ### Added

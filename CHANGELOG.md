@@ -10,6 +10,8 @@ All notable changes to filex-sign are listed here. The format follows
 
 - github.com/digitorus/pkcs7 v0.0.0-20261228112323-89cf63bcfe98 (was
   v0.0.0-20261207145846-7cfcfa4eef35).
+- github.com/digitorus/timestamp v0.0.0-20261228112630-e02b325e7186 (was
+  v0.0.0-20260914073129-b4b58b92aa51).
 
 ## [0.4.0] - 2026-12-27
 

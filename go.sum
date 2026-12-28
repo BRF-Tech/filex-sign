@@ -6,8 +6,8 @@ github.com/digitorus/pdfsign v1.0.1 h1:SgbYrl6KS5Sp1sf0s3YZ/H3QG94/wW1zXK0g4urvm
 github.com/digitorus/pdfsign v1.0.1/go.mod h1:6UObNVv3loKbZ0qIDSxWLuWD6uyLm0tZolo84sLsa3E=
 github.com/digitorus/pkcs7 v0.0.0-20261228112323-89cf63bcfe98 h1:T2tqXKEOpnkR4IxDgVA09x+x7tFi+u0FIpDwzUiUzSc=
 github.com/digitorus/pkcs7 v0.0.0-20261228112323-89cf63bcfe98/go.mod h1:OQvyvldkvDCxGsUPLSibXqM4B/Pz5RaXQP4CPo5LXs4=
-github.com/digitorus/timestamp v0.0.0-20260914073129-b4b58b92aa51 h1:C5oJXjXaNiSSCs4b+yXP3JmMGKgJhuIakXD0UdjhB2k=
-github.com/digitorus/timestamp v0.0.0-20260914073129-b4b58b92aa51/go.mod h1:UbWLJjUt4ChMltkeZK0SKTUViVg4839mnQmyH8QWH+Y=
+github.com/digitorus/timestamp v0.0.0-20261228112630-e02b325e7186 h1:9syKJC4fFncSEd2uFU8xgFYMfxdk1/3OsqU2LDxTeeQ=
+github.com/digitorus/timestamp v0.0.0-20261228112630-e02b325e7186/go.mod h1:gxWA0SkjZOEDez8//725VxoWt6dxu8UyKCHTB1xp2NU=
 github.com/extism/go-pdk v1.1.3 h1:hfViMPWrqjN6u67cIYRALZTZLk/enSPpNKa+rZ9X2SQ=
 github.com/extism/go-pdk v1.1.3/go.mod h1:Gz+LIU/YCKnKXhgge8yo5Yu1F/lbv7KtKFkiCSzW/P4=
 github.com/go-text/typesetting v0.3.5 h1:XZPUooClHY0Vf/rFyUyuPRNEkawARaFzLMQcXLSEyPk=

@@ -6,6 +6,11 @@ All notable changes to filex-sign are listed here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- github.com/digitorus/pkcs7 v0.0.0-20261228112323-89cf63bcfe98 (was
+  v0.0.0-20261207145846-7cfcfa4eef35).
+
 ## [0.4.0] - 2026-12-27
 
 Needs **filex v0.74.0** or later. No new permission.
